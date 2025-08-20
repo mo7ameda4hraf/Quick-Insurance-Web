@@ -1,0 +1,173 @@
+@import url('https://fonts.cdnfonts.com/css/neo-sans-arabic');
+:root {
+    --main-color: #213C75;
+    --sconed-color: #0AB3B1;
+    --content-color: rgba(249, 249, 249, 1);
+    --text-color: rgba(138, 138, 138, 1);
+    --opacity-color: #F5F5F533;
+    --hover-Btn-color: #35559b;
+    --box-shadow-color: #F9F9F9;
+}
+
+body {
+    font-family: 'Neo Sans Arabic', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@media (max-width: 750px) {
+    body {
+        background-color: var(--main-color) !important;
+        background-image: url("/photo/paymint image/Secure login-pana 1.svg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+    .content-otp {
+        .pack-page {
+            color: white !important;
+        }
+        background-color: #000000b8;
+        width: 100% !important;
+        margin: 0 auto !important;
+        .image {
+            display: none !important;
+        }
+        .inputs-otp {
+            padding: 100px 20px 20px !important;
+            width: 100% !important;
+            input {
+                width: 68px !important;
+                height: 68px !important;
+            }
+            p {
+                color: white !important;
+            }
+            h2 {
+                color: #4277e7 !important;
+                font-size: 35px !important;
+            }
+            .timer,
+            .back-timer {
+                color: white !important;
+            }
+            .back-timer {
+                font-size: 17px !important;
+            }
+        }
+    }
+}
+
+@media (min-width: 750px) and (max-width: 1115px) {
+    body {
+        background-color: var(--main-color) !important;
+        background-image: url("/photo/paymint image/Secure login-pana 1.svg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+    .content-otp {
+        .pack-page {
+            color: white !important;
+        }
+        background-color: #000000b8;
+        width: 80% !important;
+        margin: 0 auto !important;
+        .image {
+            display: none !important;
+        }
+        .inputs-otp {
+            width: 100% !important;
+            p {
+                color: white !important;
+            }
+            h2 {
+                color: #4277e7 !important;
+            }
+            .timer,
+            .back-timer {
+                color: white !important;
+            }
+        }
+    }
+}
+
+.content-otp {
+    .image {
+        background-color: var(--main-color);
+        width: 60%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .inputs-otp {
+        position: relative;
+        .pack-page {
+            position: absolute;
+            top: 50px;
+            right: 20px;
+            font-size: 24px;
+            font-weight: 400;
+            text-decoration: none;
+            color: rgba(115, 115, 115, 1);
+        }
+        width: 50%;
+        padding: 100px 50px 50px;
+        text-align: center;
+        h2 {
+            padding: 0 20px;
+            margin-top: 80px;
+            font-size: 40px;
+            font-weight: 500;
+            color: var(--main-color);
+        }
+        p {
+            padding: 0 20px;
+            font-size: 24px;
+            font-weight: 400;
+            color: rgba(115, 115, 115, 1);
+            margin-top: 30px;
+            cursor: pointer;
+        }
+        .timer,
+        .back-timer {
+            padding: 0 20px;
+            font-size: 20px;
+            font-weight: 500;
+            color: rgba(163, 169, 177, 1);
+        }
+        form {
+            padding: 0 20px;
+            margin-top: 70px;
+            text-align: right;
+            input {
+                font-size: 60px;
+                height: 80px;
+                text-align: right;
+                padding: 10px;
+                outline: none;
+                width: 80px;
+                border-radius: 10px;
+                background-color: white;
+                border: 1px solid rgba(231, 231, 231, 1);
+                outline: none;
+            }
+        }
+        .sure {
+            button {
+                width: 100%;
+                background-color: var(--main-color);
+                color: white;
+                border: 0;
+                font-size: 24px;
+                font-weight: 500;
+                height: 74px;
+                margin: 50px 0 100px;
+                border-radius: 10px;
+            }
+        }
+    }
+}

@@ -1,0 +1,270 @@
+@import url('https://fonts.cdnfonts.com/css/neo-sans-arabic');
+:root {
+    --main-color: #213C75;
+    --sconed-color: #0AB3B1;
+    --content-color: rgba(249, 249, 249, 1);
+    --text-color: rgba(138, 138, 138, 1);
+    --opacity-color: #F5F5F533;
+    --hover-Btn-color: #35559b;
+    --box-shadow-color: #F9F9F9;
+}
+
+body {
+    font-family: 'Neo Sans Arabic', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@media (max-width: 750px) {
+    .content-login {
+        background-color: #ffffff56;
+        width: 100% !important;
+        margin: 0 auto !important;
+        .image {
+            display: none !important;
+        }
+        .inputs-login {
+            .info {
+                label,
+                p,
+                a {
+                    font-size: 15px !important;
+                }
+                .check-lable {
+                    .checkbox {
+                        height: 18px !important;
+                        width: 18px !important;
+                        border-radius: 0;
+                    }
+                }
+                .modal-dialog {
+                    width: 75% !important;
+                    margin: 50px auto !important;
+                }
+                .modal-body {
+                    h2 {
+                        font-size: 26px !important;
+                        margin: 30px !important;
+                    }
+                    .content {
+                        padding: 15px !important;
+                        h3 {
+                            font-size: 17px !important;
+                        }
+                        label {
+                            input {
+                                height: 12px !important;
+                                width: 12px !important;
+                                margin-bottom: 5px !important;
+                            }
+                        }
+                    }
+                }
+            }
+            height: 126vh !important;
+            h2,
+            a {
+                color: #001644 !important;
+            }
+            padding: 60px 20px !important;
+            label {
+                margin-bottom: 10px !important;
+            }
+            label,
+            p {
+                color: black !important;
+            }
+            width: 100% !important;
+            input {
+                width: 100% !important;
+                height: 50px !important;
+            }
+        }
+        .footer {
+            font-size: 18px !important;
+        }
+    }
+}
+
+@media (min-width: 750px) and (max-width: 1115px) {
+    .content-login {
+        background-color: #ffffff56;
+        width: 80% !important;
+        margin: 0 auto !important;
+        .image {
+            /* display: none !important; */
+        }
+        .inputs-login {
+            width: 100% !important;
+            .info {
+                .check-lable {
+                    .checkbox {
+                        height: 18px;
+                        width: 18px !important;
+                        border-radius: 0;
+                    }
+                }
+                .modal-dialog {
+                    width: 75% !important;
+                    margin: 50px auto !important;
+                }
+                .modal-body {
+                    h2 {
+                        font-size: 26px !important;
+                        margin: 30px !important;
+                    }
+                    .content {
+                        padding: 15px !important;
+                        h3 {
+                            font-size: 17px !important;
+                        }
+                        label {
+                            input {
+                                height: 12px !important;
+                                width: 12px !important;
+                                margin-bottom: 5px !important;
+                            }
+                        }
+                    }
+                }
+            }
+            h2,
+            a {
+                color: #001644 !important;
+            }
+            label,
+            p {
+                color: black !important;
+            }
+            input {
+                width: 100% !important;
+            }
+        }
+    }
+}
+
+.content-login {
+    .image {
+        background-color: var(--main-color);
+        width: 60%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .inputs-login {
+        width: 50%;
+        padding: 100px 50px 50px;
+        text-align: center;
+        h2 {
+            font-size: 40px;
+            font-weight: 500;
+            color: var(--main-color);
+        }
+        form {
+            margin-top: 70px;
+            text-align: right;
+            .input-sec {
+                margin-bottom: 40px;
+                label {
+                    font-size: 20px;
+                    font-weight: 400;
+                    color: rgba(115, 115, 115, 1);
+                    margin-bottom: 10px;
+                }
+                input {
+                    height: 74px;
+                    text-align: right;
+                    padding: 10px;
+                    outline: none;
+                    width: 100%;
+                    border-radius: 10px;
+                    background-color: var(--content-color);
+                    border: 1px solid rgba(231, 231, 231, 1);
+                }
+                input:focus {
+                    border: 2px solid var(--main-color);
+                }
+                .error {
+                    color: red;
+                    font-size: 15px;
+                }
+            }
+            .submit {
+                height: 74px;
+                text-align: center;
+                font-size: 24px;
+                font-weight: 500;
+                color: white;
+                background-color: var(--main-color);
+                border: 0;
+                width: 100%;
+                border-radius: 10px;
+                margin-bottom: 20px;
+            }
+            .info {
+                margin-top: -31px;
+                p,
+                label,
+                a {
+                    font-weight: 400;
+                    color: rgba(163, 169, 177, 1);
+                    font-size: 20px;
+                }
+                .check-lable {
+                    gap: 10px;
+                    align-items: baseline;
+                    .checkbox {
+                        height: 18px;
+                        width: 18px;
+                        border-radius: 0;
+                    }
+                }
+                .modal-body {
+                    h2 {
+                        font-size: 30px;
+                        text-align: center;
+                        margin: 50px;
+                        font-weight: 500;
+                    }
+                    .content {
+                        padding: 30px;
+                        h3 {
+                            font-size: 20px;
+                            font-weight: 500;
+                            color: var(--main-color);
+                        }
+                        label {
+                            gap: 10px;
+                            justify-content: end;
+                            align-items: baseline;
+                            display: flex;
+                            input {
+                                height: 12px;
+                                width: 12px;
+                                margin-bottom: 5px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        .footer {
+            display: flex;
+            justify-content: center;
+            font-size: 20px;
+            gap: 5px;
+            p {
+                font-weight: 400;
+                color: rgba(163, 169, 177, 1);
+            }
+            a {
+                text-decoration: none;
+                color: var(--main-color);
+                font-weight: 500;
+            }
+        }
+    }
+}

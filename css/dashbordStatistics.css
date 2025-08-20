@@ -1,0 +1,106 @@
+            @import url('https://fonts.cdnfonts.com/css/neo-sans-arabic');
+             :root {
+                --main-color: #213C75;
+                --sconed-color: #0AB3B1;
+                --content-color: rgba(249, 249, 249, 1);
+                --text-color: rgba(138, 138, 138, 1);
+                --opacity-color: #F5F5F533;
+                --hover-Btn-color: #35559b;
+                --box-shadow-color: #F9F9F9;
+            }
+            
+            body {
+                /* overflow-x: hidden; */
+                font-family: 'Neo Sans Arabic', sans-serif;
+                background-color: rgba(237, 237, 237, 1) !important;
+            }
+            
+            * {
+                margin: 0;
+                padding: 0;
+            }
+            
+            ul {
+                list-style: none;
+            }
+            
+            @media (min-width: 780px) and (max-width: 1050px) {
+                .statistics {
+                    .dashbord {
+                        width: 250px !important;
+                    }
+                    .content {
+                        margin-right: 280px !important;
+                    }
+                }
+            }
+            
+            .statistics {
+                direction: rtl;
+                gap: 20px;
+                .dashbord {
+                    direction: ltr;
+                    height: 100vh;
+                    position: fixed;
+                    overflow-x: hidden;
+                    top: 0;
+                    right: 0;
+                    a {
+                        text-decoration: none;
+                    }
+                    padding: 50px 0 150px;
+                    text-align: center;
+                    background-color: white;
+                    width: 400px;
+                    ul {
+                        padding-top: 20px;
+                        padding-left: 0 !important;
+                        text-align: right;
+                        li {
+                            .active {
+                                color: var(--main-color);
+                                transform: scale(1.05);
+                            }
+                            a {
+                                display: block;
+                                cursor: pointer;
+                                font-size: 20px;
+                                font-weight: 400;
+                                color: rgba(155, 156, 159, 1);
+                                padding: 30px 40px;
+                                border-bottom: 1px solid rgba(237, 237, 237, 1);
+                            }
+                            a:hover {
+                                color: var(--main-color);
+                                transform: scale(1.05);
+                            }
+                        }
+                    }
+                }
+                .content {
+                    margin-right: 424px;
+                    padding: 50px;
+                    background-color: white;
+                    width: -webkit-fill-available;
+                    h2 {
+                        margin-bottom: 80px;
+                        font-size: 30px;
+                        font-weight: 500;
+                        color: var(--main-color);
+                    }
+                    .data {
+                        gap: 50px;
+                        h4 {
+                            margin-bottom: 40px;
+                            font-size: 24px;
+                            font-weight: 400;
+                            color: rgba(105, 122, 141, 1);
+                        }
+                        p {
+                            margin-bottom: 31px;
+                            font-size: 25px;
+                            font-weight: 400;
+                        }
+                    }
+                }
+            }
