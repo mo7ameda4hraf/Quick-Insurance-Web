@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Data Car page</title>
+    <link rel="icon" type="image/png" href="photo/Screenshot 2023-08-06 at 9.07 1.svg">
+
     <!--Font Awesome-->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <!--slick link-->
@@ -45,11 +47,11 @@
         <!--Quick Head-->
         <nav class="navbar navbar-expand-lg bg-body-tertiary">
             <div class="container-fluid container">
-                <img src="photo/Screenshot 2023-08-06 at 9.07 1.svg " alt=" ">
+                <a href="index.html"><img src="photo/Screenshot 2023-08-06 at 9.07 1.svg " alt=" " style="cursor: pointer;"></a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
-                <div class="collapse navbar-collapse" id="navbarSupportedContent" style="gap: 50px;">
+                <div class="collapse navbar-collapse" id="navbarSupportedContent" style="gap: 80px;">
                     <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                         <li class="nav-item">
                             <a class="nav-link active" aria-current="page" href="#">الرئيسية</a>
@@ -61,7 +63,7 @@
                             <a class="nav-link " href="#" role="button" aria-expanded="false">خدماتنا</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link ">تواصل معنا</a>
+                            <a class="nav-link " href="#">تواصل معنا</a>
                         </li>
                     </ul>
                     <div class="d-flex content-btn" role="search">
@@ -183,59 +185,95 @@
                                 <div id="hidden" class="d-none">
                                     <div class="check-ads d-flex justify-content-between">
                                         <div>
-                                            <div>
-                                                <input type="checkbox">
-                                                <label for="">جهاز إنذار ضد السرقة</label>
+                                            <div class="form-check">
+                                                <label class="container-check">
+                                                    <input type="checkbox" id="q">
+                                                    <div class="checkmark"></div>
+                                                </label>
+                                                <label for="q">جهاز إنذار ضد السرقة</label>
                                             </div>
-                                            <div>
-                                                <input type="checkbox">
-                                                <label for="">حساسات أمامية</label>
+                                            <div class="form-check">
+                                                <label class="container-check">
+                                                    <input type="checkbox" id="w">
+                                                    <div class="checkmark"></div>
+                                                </label>
+                                                <label for="w">حساسات أمامية</label>
                                             </div>
-                                            <div>
-                                                <input type="checkbox">
-                                                <label for="">جهاز إنذار ضد السرقة</label>
+                                            <div class="form-check">
+                                                <label class="container-check">
+                                                    <input type="checkbox" id="e">
+                                                    <div class="checkmark"></div>
+                                                </label>
+                                                <label for="e">جهاز إنذار ضد السرقة</label>
                                             </div>
-                                            <div>
-                                                <input type="checkbox">
-                                                <label for="">جهاز إنذار ضد السرقة</label>
-                                            </div>
-                                        </div>
-                                        <!---->
-                                        <div>
-                                            <div>
-                                                <input type="checkbox">
-                                                <label for="">طفاية الحريق</label>
-                                            </div>
-                                            <div>
-                                                <input type="checkbox">
-                                                <label for="">كاميرا أمامية</label>
-                                            </div>
-                                            <div>
-                                                <input type="checkbox">
-                                                <label for="">نظام مكابح مانع للإنزلاق</label>
-                                            </div>
-                                            <div>
-                                                <input type="checkbox">
-                                                <label for="">مثبت السرعة التكيفي</label>
+                                            <div class="form-check">
+                                                <label class="container-check">
+                                                    <input type="checkbox" id="r">
+                                                    <div class="checkmark"></div>
+                                                </label>
+                                                <label for="r">جهاز إنذار ضد السرقة</label>
                                             </div>
                                         </div>
                                         <!---->
                                         <div>
                                             <div>
-                                                <input type="checkbox">
-                                                <label for="">كاميرا ذات 360 درجة</label>
+                                                <label class="container-check">
+                                                    <input type="checkbox" id="t">
+                                                    <div class="checkmark"></div>
+                                                </label>
+                                                <label for="t">طفاية الحريق</label>
                                             </div>
                                             <div>
-                                                <input type="checkbox">
-                                                <label for="">كاميرا خلفية</label>
+                                                <label class="container-check">
+                                                    <input type="checkbox" id="y">
+                                                    <div class="checkmark"></div>
+                                                </label>
+                                                <label for="y">كاميرا أمامية</label>
                                             </div>
                                             <div>
-                                                <input type="checkbox">
-                                                <label for="">حساسات خلفية</label>
+                                                <label class="container-check">
+                                                    <input type="checkbox" id="u">
+                                                    <div class="checkmark"></div>
+                                                </label>
+                                                <label for="u">نظام مكابح مانع للإنزلاق</label>
                                             </div>
                                             <div>
-                                                <input type="checkbox">
-                                                <label for="">نظام مكابح أتوماتيكي</label>
+                                                <label class="container-check">
+                                                    <input type="checkbox" id="i">
+                                                    <div class="checkmark"></div>
+                                                </label>
+                                                <label for="i">مثبت السرعة التكيفي</label>
+                                            </div>
+                                        </div>
+                                        <!---->
+                                        <div>
+                                            <div>
+                                                <label class="container-check">
+                                                    <input type="checkbox" id="o">
+                                                    <div class="checkmark"></div>
+                                                </label>
+                                                <label for="o">كاميرا ذات 360 درجة</label>
+                                            </div>
+                                            <div>
+                                                <label class="container-check">
+                                                    <input type="checkbox" id="p">
+                                                    <div class="checkmark"></div>
+                                                </label>
+                                                <label for="p">كاميرا خلفية</label>
+                                            </div>
+                                            <div>
+                                                <label class="container-check">
+                                                    <input type="checkbox" id="a">
+                                                    <div class="checkmark"></div>
+                                                </label>
+                                                <label for="a">حساسات خلفية</label>
+                                            </div>
+                                            <div>
+                                                <label class="container-check">
+                                                    <input type="checkbox" id="s">
+                                                    <div class="checkmark"></div>
+                                                </label>
+                                                <label for="s">نظام مكابح أتوماتيكي</label>
                                             </div>
                                         </div>
                                         <!---->
@@ -331,8 +369,12 @@
                                                         </div>
                                                     </div>
                                                     <div class="check-option">
-                                                        <div>
-                                                            <input type="checkbox" id="checkCity" class="checkCity">
+                                                        <div class="main">
+                                                            <!-- <input type="checkbox" id="checkCity" class="checkCity"> -->
+                                                            <label class="container-check">
+                                                                <input type="checkbox" id="checkCity" class="checkCity">
+                                                                <div class="checkmark"></div>
+                                                            </label>
                                                             <label for="checkCity">هل مدينة قيادة المركبة غير مدينة العمل؟</label>
                                                         </div>
                                                         <div id="select-city" class="d-none select-city" style="display: flex; flex-direction: column;">
@@ -343,8 +385,11 @@
                                                                 <option value="">مكه</option>
                                                             </select>
                                                         </div>
-                                                        <div>
-                                                            <input type="checkbox" id="checkLicese" class="checkLicese">
+                                                        <div class="main">
+                                                            <label class="container-check">
+                                                                <input type="checkbox" id="checkLicese" class="checkLicese">
+                                                                <div class="checkmark"></div>
+                                                            </label>
                                                             <label for="checkLicese">هل لدي طالب التأمين رخص قيادة من دولة أخري؟</label>
                                                         </div>
                                                         <div class="container-licese">
@@ -375,10 +420,11 @@
                                                                 </div>
                                                             </div>
                                                         </div>
-
-
-                                                        <div>
-                                                            <input type="checkbox" id="checkFear" class="checkFear">
+                                                        <div class="main">
+                                                            <label class="container-check">
+                                                                <input type="checkbox" id="checkFear" class="checkFear">
+                                                                <div class="checkmark"></div>
+                                                            </label>
                                                             <label for="checkFear">هل توجد مخالفات مرورية علي طالب التأمين؟</label>
                                                         </div>
                                                         <div class="fear d-none d-flex justify-content-between" id="fear">
@@ -407,8 +453,11 @@
                                                                 <label for="">القيادة عكس الاتجاه</label>
                                                             </div>
                                                         </div>
-                                                        <div>
-                                                            <input type="checkbox" id="checkCharity" class="checkCharity">
+                                                        <div class="main">
+                                                            <label class="container-check">
+                                                                <input type="checkbox" id="checkCharity" class="checkCharity">
+                                                                <div class="checkmark"></div>
+                                                            </label>
                                                             <label for="checkCharity">هل لدي مالك الوثيقة ظروف صحية او قيود علي الرخصة؟</label>
                                                         </div>
                                                         <div class="charity d-none d-flex justify-content-between" id="charity">

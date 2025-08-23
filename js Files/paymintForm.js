@@ -17,3 +17,47 @@ buttons.forEach(btn => {
         }
     })
 })
+
+
+// input cards:
+
+let inputs = document.querySelectorAll(".cardNumber");
+
+let realValues = new Map();
+
+inputs.forEach((input, index) => {
+    realValues.set(index, "");
+
+    input.addEventListener("beforeinput", function(e) {
+        let realValue = realValues.get(index);
+
+        if (/\d/.test(e.data)) {
+            realValue += e.data;
+        }
+
+        if (e.inputType === "deleteContentBackward") {
+            realValue = realValue.slice(0, -1);
+        }
+
+        let masked = "";
+        if (realValue.length > 4) {
+            masked = "*".repeat(realValue.length - 4) + realValue.slice(-4);
+        } else {
+            masked = realValue;
+        }
+
+        e.target.value = masked;
+
+        realValues.set(index, realValue);
+
+        e.preventDefault();
+    });
+});
+
+document.addEventListener("keydown", function(e) {
+    if (e.key === "Enter") {
+        inputs.forEach((inp, i) => {
+            console.log(`الرقم الحقيقي للـ input رقم ${i + 1}:`, realValues.get(i));
+        });
+    }
+});

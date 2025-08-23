@@ -78,10 +78,10 @@ function changeContentForm(event) {
 
 $(document).ready(function() {
     $('.scroll').slick({
-        dots: true, // Show dot indicators
+        dots: false, // Show dot indicators
         infinite: true, // Infinite looping
         speed: 300, // Transition speed
-        slidesToShow: 1, // Number of slides to show at once
+        slidesToShow: 3, // Number of slides to show at once
         slidesToScroll: 1, // Number of slides to scroll
         autoplay: false, // Auto-play
         autoplaySpeed: 2000, // Auto-play speed in ms
@@ -135,29 +135,87 @@ $(document).ready(function() {
     });
 });
 //-----------------------------------------------------------------------
-$(document).ready(function() {
-    $('.companies').slick({
-        dots: false, // Show dot indicators
-        infinite: true, // Infinite looping
-        speed: 200, // Transition speed
-        slidesToShow: 5, // Number of slides to show at once
-        slidesToScroll: 1, // Number of slides to scroll
-        autoplay: true, // Auto-play
-        autoplaySpeed: 1000, // Auto-play speed in ms
-        responsive: [ // Responsive breakpoints
-            {
-                breakpoint: 768,
-                settings: {
-                    slidesToShow: 2
-                }
-            },
-            {
-                breakpoint: 480,
-                settings: {
-                    slidesToShow: 1
+// $(document).ready(function() {
+//     $('.companies').slick({
+//         dots: false, // Show dot indicators
+//         infinite: true, // Infinite looping
+//         speed: 200, // Transition speed
+//         slidesToShow: 5, // Number of slides to show at once
+//         slidesToScroll: 1, // Number of slides to scroll
+//         autoplay: true, // Auto-play
+//         autoplaySpeed: 1000, // Auto-play speed in ms
+//         responsive: [ // Responsive breakpoints
+//             {
+//                 breakpoint: 768,
+//                 settings: {
+//                     slidesToShow: 2
+//                 }
+//             },
+//             {
+//                 breakpoint: 480,
+//                 settings: {
+//                     slidesToShow: 1
+//                 }
+//             }
+//         ]
+//     });
+// });
+//---------------------------------------------------------------------------------
+var autoSwap = setInterval(swap, 3000);
+
+$("ul, span").hover(
+    function() { clearInterval(autoSwap); },
+    function() { autoSwap = setInterval(swap, 3000); }
+);
+
+var startItem = 1;
+var position = 0;
+var itemCount = $(".carousel__3d li.items").length;
+var resetCount = itemCount;
+
+function swap(action) {
+    if (action == "counter-clockwise") {
+        var leftitem = $(".left-pos").attr("id") - 1;
+        if (leftitem == 0) { leftitem = itemCount; }
+
+        $(".right-pos").removeClass("right-pos").addClass("back-pos");
+        $(".main-pos").removeClass("main-pos").addClass("right-pos");
+        $(".left-pos").removeClass("left-pos").addClass("main-pos");
+        $("#" + leftitem + "").removeClass("back-pos").addClass("left-pos");
+
+        startItem--;
+        if (startItem < 1) { startItem = itemCount; }
+    }
+
+    if (action == "clockwise" || !action) {
+        function pos(value) {
+            if (value != "leftposition") {
+                position++;
+                if (startItem + position > resetCount) {
+                    position = 1 - startItem;
                 }
             }
-        ]
-    });
+            if (value == "leftposition") {
+                position = startItem - 1;
+                if (position < 1) { position = itemCount; }
+            }
+            return position;
+        }
+
+        $("#" + startItem).removeClass("main-pos").addClass("left-pos");
+        $("#" + (startItem + pos())).removeClass("right-pos").addClass("main-pos");
+        $("#" + (startItem + pos())).removeClass("back-pos").addClass("right-pos");
+        $("#" + pos("leftposition")).removeClass("left-pos").addClass("back-pos");
+
+        startItem++;
+        position = 0;
+        if (startItem > itemCount) { startItem = 1; }
+    }
+}
+
+$("#next").click(function() { swap("clockwise"); });
+$("#prev").click(function() { swap("counter-clockwise"); });
+
+$("li").click(function() {
+    if ($(this).hasClass("left-pos")) { swap("counter-clockwise"); } else { swap("clockwise"); }
 });
-//---------------------------------------------------------------------------------

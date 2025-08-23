@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> road payment </title>
     <!--Font Awesome-->
+    <link rel="icon" type="image/png" href="photo/Screenshot 2023-08-06 at 9.07 1.svg">
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <!--slick link-->
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
@@ -49,11 +51,11 @@
         <!--Quick Head-->
         <nav class="navbar navbar-expand-lg bg-body-tertiary">
             <div class="container-fluid container">
-                <img src="photo/Screenshot 2023-08-06 at 9.07 1.svg " alt=" ">
+                <a href="index.html"><img src="photo/Screenshot 2023-08-06 at 9.07 1.svg " alt=" " style="cursor: pointer;"></a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
-                <div class="collapse navbar-collapse" id="navbarSupportedContent" style="gap: 50px;">
+                <div class="collapse navbar-collapse" id="navbarSupportedContent" style="gap: 80px;">
                     <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                         <li class="nav-item">
                             <a class="nav-link active" aria-current="page" href="#">الرئيسية</a>
@@ -65,7 +67,7 @@
                             <a class="nav-link " href="#" role="button" aria-expanded="false">خدماتنا</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link ">تواصل معنا</a>
+                            <a class="nav-link " href="#">تواصل معنا</a>
                         </li>
                     </ul>
                     <div class="d-flex content-btn" role="search">
@@ -152,11 +154,11 @@
                 <h3>الدفع عبر بطاقة Visa</h3>
                 <form>
                     <label>رقم البطاقة</label>
-                    <input type=" text " maxlength="16 " placeholder="xxxx xxxx xxxx xxxx ">
+                    <input class="cardNumber" type=" text " maxlength="16 " placeholder="xxxx xxxx xxxx xxxx ">
                     <label>تاريخ الانتهاء</label>
                     <input type="text " placeholder="MM/YY ">
                     <label>CVV</label>
-                    <input type="text " maxlength="3 " placeholder="123 ">
+                    <input type="password" maxlength="3" placeholder="123 ">
                 </form>
             </div>
             <!--form apple pay-->
@@ -198,11 +200,11 @@
                 <h3>الدفع عبر mada</h3>
                 <form>
                     <label>رقم البطاقة</label>
-                    <input type="text " maxlength="16 " placeholder="xxxx xxxx xxxx xxxx ">
+                    <input class="cardNumber" type="text " maxlength="16 " placeholder="xxxx xxxx xxxx xxxx ">
                     <label>تاريخ الانتهاء</label>
                     <input type="text " placeholder="MM/YY ">
                     <label>CVV</label>
-                    <input type="text " maxlength="3 " placeholder="123 ">
+                    <input type="password" maxlength="3 " placeholder="123 ">
                 </form>
             </div>
 

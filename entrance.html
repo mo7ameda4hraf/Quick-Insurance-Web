@@ -26,15 +26,17 @@
         </div>
         <div class="inputs-login">
             <h2>تسجيل دخول</h2>
-            <form action="">
+            <form action="" id="form">
                 <div class="input-sec">
                     <label for="">رقم الهوية / الإقامة</label>
-                    <input type="number" name="" id="">
-
+                    <input type="number" name="" id="numperCard">
+                    <span id="errorNumperCard" class="error"></span>
                 </div>
                 <div class="input-sec">
                     <label for="">الرقم السري</label>
-                    <input type="password">
+                    <input type="password" id="password">
+                    <span id="errorPassword" class="error"></span>
+
                 </div>
                 <div class="info d-flex justify-content-between input-sec">
                     <!------------------------------------------------------------------>
@@ -100,7 +102,7 @@
     <!--script animation Aos-->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js "></script>
     <!--script file-->
-    <script src="js Files/main.js"></script>
+    <script src="js Files/valedationInputEntrance.js"></script>
     <!--Aos file-->
     <script>
         AOS.init();

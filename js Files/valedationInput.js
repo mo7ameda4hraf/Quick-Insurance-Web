@@ -1,17 +1,3 @@
-// //inputs
-// let form = document.getElementById("form");
-// let email = document.getElementById("email").value;
-// let numperCard = document.getElementById("numperCard");
-// let phone = document.getElementById("phone");
-// let password = document.getElementById("password");
-
-
-// //msg error
-// let errorEmail = document.getElementById("errorEmail");
-// let errorNumperCard = document.getElementById("errorNumperCard");
-// let errorPhone = document.getElementById("errorPhone");
-// let errorPassword = document.getElementById("errorPassword");
-
 let form = document.getElementById("form");
 
 let email = document.getElementById("email");
