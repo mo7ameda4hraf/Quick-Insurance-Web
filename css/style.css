@@ -70,7 +70,7 @@ ul {
     .services {
         .box-servies {
             .checker-head {
-                width: 70% !important;
+                width: 80% !important;
                 img {
                     width: 43px !important;
                     margin-bottom: 0 !important;
@@ -86,7 +86,7 @@ ul {
                 margin-top: 20px !important;
                 .radio-input {
                     span {
-                        font-size: 13px !important;
+                        font-size: 11px !important;
                     }
                     label {
                         height: 43px !important;
@@ -128,7 +128,12 @@ ul {
                     margin: 0 auto 10px !important;
                 }
                 label {
-                    font-size: 9px !important;
+                    font-size: 12px !important;
+                    direction: rtl;
+                }
+                .checkmark {
+                    width: 18px !important;
+                    height: 18px !important;
                 }
             }
         }
@@ -169,11 +174,8 @@ ul {
             font-size: 18px !important;
         }
         .container {
-            .row {
-                width: 256px !important;
-                div {
-                    padding: 24px 12px !important;
-                    flex: 15 0 184px !important;
+            .scroll {
+                .add-scroll {
                     h4 {
                         font-size: 20px !important;
                     }
@@ -814,7 +816,7 @@ ul {
             display: block;
         }
         h5:hover {
-            transform: translate(20px, 20px);
+            transform: scale(1.02);
         }
         .change {
             position: relative;

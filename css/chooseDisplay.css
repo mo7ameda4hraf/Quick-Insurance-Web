@@ -70,8 +70,19 @@ ul {
         }
     }
     .box-card {
+        .cards-container {
+            .card {
+                .footer-card {
+                    p {
+                        font-size: 13px !important;
+                    }
+                }
+            }
+        }
         .head {
+            flex-direction: column-reverse;
             .sort-cards {
+                margin-top: 10px !important;
                 p {
                     display: none;
                 }

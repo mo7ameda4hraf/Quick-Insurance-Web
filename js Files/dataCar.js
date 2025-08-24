@@ -61,7 +61,8 @@ function clickBtnAdd() {
     let content = document.createElement("div");
     content.className = "licese d-flex justify-content-between align-items-center";
     content.style.marginTop = "-40px";
-    content.style.padding = "20px"
+    content.style.padding = "20px";
+    // content.style.flexDirection = "column"
 
 
     content.innerHTML = `

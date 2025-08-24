@@ -32,7 +32,7 @@ ul {
 
 @media (max-width: 780px) {
     .content {
-        width: 85% !important;
+        width: 91% !important;
     }
     .header {
         .communication {
@@ -80,6 +80,13 @@ ul {
             flex-direction: row !important;
         }
     }
+    .ads-data-car {
+        #hidden {
+            .check-ads {
+                flex-direction: column;
+            }
+        }
+    }
     .ads {
         flex-direction: column !important;
         div {
@@ -90,6 +97,47 @@ ul {
         & .content {
             .content-info {
                 gap: 11px !important;
+            }
+        }
+        .add-driver {
+            .selected {
+                flex-direction: column;
+                div {
+                    width: 100% !important;
+                }
+            }
+            .check-option {
+                .fear-Add,
+                .charity-Add {
+                    display: block !important;
+                }
+            }
+            .btn-footer {
+                button {
+                    width: 120px !important;
+                }
+                .active {
+                    width: 190px !important;
+                }
+            }
+        }
+        .edit {
+            .selected {
+                flex-direction: column;
+                div {
+                    width: 100% !important;
+                }
+            }
+            .check-option {
+                #select-city {
+                    select {
+                        width: 40% !important;
+                    }
+                }
+                .fear,
+                .charity {
+                    flex-direction: column !important;
+                }
             }
         }
     }
@@ -339,7 +387,7 @@ ul {
         padding-top: 40px;
         direction: rtl;
         .accordion-item {
-            padding: 20px;
+            padding-top: 20px;
             border: none;
         }
         button {
@@ -435,7 +483,7 @@ ul {
         padding-top: 40px;
         direction: rtl;
         .accordion-item {
-            padding: 20px;
+            padding-top: 20px;
             border: none;
         }
         button {
@@ -523,6 +571,7 @@ ul {
             padding: 16px;
             .main {
                 display: flex;
+                align-items: center;
                 label {
                     cursor: pointer;
                 }
